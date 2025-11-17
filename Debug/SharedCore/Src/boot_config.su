@@ -1,0 +1,17 @@
+C:/Users/gianp/STM32CubeIDE/workspace_cl/orione_fw/Core/Src/boot_config.c:26:26:BootConfig_Init	16	static
+C:/Users/gianp/STM32CubeIDE/workspace_cl/orione_fw/Core/Src/boot_config.c:54:26:BootConfig_Load	24	static
+C:/Users/gianp/STM32CubeIDE/workspace_cl/orione_fw/Core/Src/boot_config.c:75:26:BootConfig_Save	280	static
+C:/Users/gianp/STM32CubeIDE/workspace_cl/orione_fw/Core/Src/boot_config.c:111:26:BootConfig_Erase	16	static
+C:/Users/gianp/STM32CubeIDE/workspace_cl/orione_fw/Core/Src/boot_config.c:132:26:BootConfig_SetUpdatePending	296	static
+C:/Users/gianp/STM32CubeIDE/workspace_cl/orione_fw/Core/Src/boot_config.c:167:26:BootConfig_ClearUpdatePending	272	static
+C:/Users/gianp/STM32CubeIDE/workspace_cl/orione_fw/Core/Src/boot_config.c:191:6:BootConfig_IsUpdatePending	264	static
+C:/Users/gianp/STM32CubeIDE/workspace_cl/orione_fw/Core/Src/boot_config.c:212:24:BootConfig_GetActiveBank	264	static
+C:/Users/gianp/STM32CubeIDE/workspace_cl/orione_fw/Core/Src/boot_config.c:229:26:BootConfig_SetActiveBank	280	static
+C:/Users/gianp/STM32CubeIDE/workspace_cl/orione_fw/Core/Src/boot_config.c:253:26:BootConfig_UpdateBankAInfo	296	static
+C:/Users/gianp/STM32CubeIDE/workspace_cl/orione_fw/Core/Src/boot_config.c:289:26:BootConfig_IncrementBootCount	272	static
+C:/Users/gianp/STM32CubeIDE/workspace_cl/orione_fw/Core/Src/boot_config.c:315:26:BootConfig_ResetBootCount	272	static
+C:/Users/gianp/STM32CubeIDE/workspace_cl/orione_fw/Core/Src/boot_config.c:339:9:BootConfig_GetBootCount	264	static
+C:/Users/gianp/STM32CubeIDE/workspace_cl/orione_fw/Core/Src/boot_config.c:356:6:BootConfig_IsBootFailureThresholdExceeded	8	static
+C:/Users/gianp/STM32CubeIDE/workspace_cl/orione_fw/Core/Src/boot_config.c:368:6:BootConfig_Validate	16	static
+C:/Users/gianp/STM32CubeIDE/workspace_cl/orione_fw/Core/Src/boot_config.c:390:6:BootConfig_LoadDefaults	16	static
+C:/Users/gianp/STM32CubeIDE/workspace_cl/orione_fw/Core/Src/boot_config.c:426:6:BootConfig_GetVersionString	32	static

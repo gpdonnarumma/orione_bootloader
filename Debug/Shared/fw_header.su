@@ -1,0 +1,10 @@
+../Shared/fw_header.c:25:6:FwHeader_Validate	16	static
+../Shared/fw_header.c:47:6:FwHeader_VerifyFirmware	24	static
+../Shared/fw_header.c:77:24:FwHeader_Read	24	static
+../Shared/fw_header.c:98:24:FwHeader_ReadBankA	16	static
+../Shared/fw_header.c:106:24:FwHeader_ReadBankB	16	static
+../Shared/fw_header.c:118:6:FwHeader_Create	24	static
+../Shared/fw_header.c:157:6:FwHeader_GetVersionString	32	static
+../Shared/fw_header.c:173:5:FwHeader_CompareVersion	16	static
+../Shared/fw_header.c:201:6:FwHeader_IsValidSize	16	static
+../Shared/fw_header.c:210:10:FwHeader_GetFirmwareStartAddress	16	static

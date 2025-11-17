@@ -1,0 +1,10 @@
+../Shared/fw_header.c:25:6:FwHeader_Validate	4
+../Shared/fw_header.c:47:6:FwHeader_VerifyFirmware	4
+../Shared/fw_header.c:77:24:FwHeader_Read	3
+../Shared/fw_header.c:98:24:FwHeader_ReadBankA	1
+../Shared/fw_header.c:106:24:FwHeader_ReadBankB	1
+../Shared/fw_header.c:118:6:FwHeader_Create	2
+../Shared/fw_header.c:157:6:FwHeader_GetVersionString	4
+../Shared/fw_header.c:173:5:FwHeader_CompareVersion	9
+../Shared/fw_header.c:201:6:FwHeader_IsValidSize	3
+../Shared/fw_header.c:210:10:FwHeader_GetFirmwareStartAddress	1
